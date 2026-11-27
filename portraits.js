@@ -85,4 +85,9 @@ window.MATCHSTICK_PORTRAITS = [
     author: 'Настя',
     photo: 'photos/portrait-17.webp',
   },
+  {
+    code: 'Амбассадор полиамории',
+    author: 'Женя',
+    photo: 'photos/portrait-18.webp',
+  },
 ];
