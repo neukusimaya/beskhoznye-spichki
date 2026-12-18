@@ -90,4 +90,9 @@ window.MATCHSTICK_PORTRAITS = [
     author: 'Женя',
     photo: 'photos/portrait-18.webp',
   },
+  {
+    code: 'Полежайкин',
+    author: 'Светлана',
+    photo: 'photos/portrait-19.webp',
+  },
 ];
